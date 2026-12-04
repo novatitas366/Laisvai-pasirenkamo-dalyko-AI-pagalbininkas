@@ -1,0 +1,17 @@
+{
+  "name": "elective-assistant-e2e",
+  "version": "1.0.0",
+  "private": true,
+  "description": "E2E funkciniai testai (Adaptability, ISO/IEC 25010) – Chromium, Firefox, WebKit",
+  "type": "module",
+  "scripts": {
+    "test": "playwright test",
+    "test:docker": "docker run --rm --network host --ipc=host --user \"$(id -u):$(id -g)\" -e HOME=/tmp -e CI=1 -v \"$PWD/..\":/work -w /work/e2e mcr.microsoft.com/playwright:v1.65.2-noble npx playwright test",
+    "summary": "node scripts/summary.mjs",
+    "report": "playwright show-report ../quality/results/kd2/adaptability/html-report",
+    "install-browsers": "playwright install chromium firefox webkit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2"
+  }
+}
