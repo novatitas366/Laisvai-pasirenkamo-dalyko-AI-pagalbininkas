@@ -1,0 +1,19 @@
+{
+  "name": "elective-assistant-e2e",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "KD2: User Error Protection matavimas su Playwright",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:headed": "playwright test --headed",
+    "test:f1": "playwright test tests/f1-registracija-prisijungimas.spec.js",
+    "test:f2": "playwright test tests/f2-dalyku-ivedimas.spec.js",
+    "report": "playwright show-report",
+    "codegen": "playwright codegen http://localhost:5173/login"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2"
+  }
+}

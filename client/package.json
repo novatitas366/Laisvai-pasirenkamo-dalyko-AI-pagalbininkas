@@ -9,6 +9,8 @@
     "preview": "vite preview",
     "test": "node node_modules/.bin/jest --config jest.config.cjs",
     "test:coverage": "node node_modules/.bin/jest --config jest.config.cjs --coverage",
+    "coverage:current": "node node_modules/jest/bin/jest.js --config jest.config.cjs --coverage",
+    "coverage:full": "node node_modules/jest/bin/jest.js --config jest.coverage-full.config.cjs --coverage",
     "test:s2:hobbies": "node node_modules/.bin/jest --config jest.config.cjs 'HobbiesForm|hobbyFieldStatus' --coverage --collectCoverageFrom=src/components/forms/HobbiesForm.jsx --collectCoverageFrom=src/utils/hobbyFieldStatus.js"
   },
   "dependencies": {

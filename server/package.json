@@ -21,7 +21,10 @@
     "test:all": "node --experimental-vm-modules node_modules/.bin/jest --config jest.config.cjs --runInBand --forceExit",
     "test:document-extract": "node --experimental-vm-modules node_modules/.bin/jest --config jest.config.cjs --runInBand --forceExit --no-coverage --testPathPatterns=document-extract",
     "test:study-programs": "node --experimental-vm-modules node_modules/.bin/jest --config jest.config.cjs --runInBand --forceExit --no-coverage --testPathPatterns=studyPrograms",
-    "setup-db": "node src/scripts/setupDatabase.js"
+    "setup-db": "node src/scripts/setupDatabase.js",
+    "coverage:current": "node --experimental-vm-modules node_modules/jest/bin/jest.js --config jest.config.cjs --runInBand --forceExit --coverage",
+    "coverage:full": "node --experimental-vm-modules node_modules/jest/bin/jest.js --config jest.coverage-full.config.cjs --runInBand --forceExit --coverage",
+    "coverage:full:be-auth": "node --experimental-vm-modules node_modules/jest/bin/jest.js --config jest.coverage-full.config.cjs --runInBand --forceExit --coverage --testPathIgnorePatterns=/node_modules/ --testPathIgnorePatterns=/tests/integration/ --testPathIgnorePatterns=auth.controller.test"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.89.0",
