@@ -1,0 +1,1005 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      ".\\e2e\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--reporter=json"
+    ],
+    "configFile": ".\\e2e\\playwright.config.js",
+    "rootDir": "./e2e/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "./e2e/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "./e2e/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": ".\\e2e\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": ".\\e2e\\tests",
+        "snapshotDir": ".\\e2e\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://localhost:5173",
+          "trace": "on",
+          "screenshot": "on",
+          "video": "retain-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.2",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "00-codegen-pirmas.spec.js",
+      "file": "00-codegen-pirmas.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "codegen: sėkmingas prisijungimas su testiniu vartotoju",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2720,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-05T18:52:09.848Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": ".\\e2e\\test-results\\00-codegen-pirmas-codegen--0fc38-gimas-su-testiniu-vartotoju-chromium\\test-finished-1.png"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": ".\\e2e\\test-results\\00-codegen-pirmas-codegen--0fc38-gimas-su-testiniu-vartotoju-chromium\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3d797f1d4ee4a168d423-74b30d86fb60513c8329",
+          "file": "00-codegen-pirmas.spec.js",
+          "line": 3,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "f1-registracija-prisijungimas.spec.js",
+      "file": "f1-registracija-prisijungimas.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "F1: registracija (/register)",
+          "file": "f1-registracija-prisijungimas.spec.js",
+          "line": 23,
+          "column": 6,
+          "specs": [
+            {
+              "title": "F1-1: tuščia registracijos forma",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 561,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-05T18:52:12.726Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": ".\\e2e\\test-results\\f1-registracija-prisijungi-5fd41--tuščia-registracijos-forma-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": ".\\e2e\\test-results\\f1-registracija-prisijungi-5fd41--tuščia-registracijos-forma-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f9b6227d994513b695af-9485b73fcce7ca75a8a3",
+              "file": "f1-registracija-prisijungimas.spec.js",
+              "line": 28,
+              "column": 3
+            },
+            {
+              "title": "F1-2: el. paštas be @",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 561,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-05T18:52:13.311Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": ".\\e2e\\test-results\\f1-registracija-prisijungi-3103b-register-F1-2-el-paštas-be--chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": ".\\e2e\\test-results\\f1-registracija-prisijungi-3103b-register-F1-2-el-paštas-be--chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f9b6227d994513b695af-d4ae68c6030ace643dec",
+              "file": "f1-registracija-prisijungimas.spec.js",
+              "line": 40,
+              "column": 3
+            },
+            {
+              "title": "F1-3: per trumpas slaptažodis",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 663,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-05T18:52:13.902Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": ".\\e2e\\test-results\\f1-registracija-prisijungi-a2fa9-1-3-per-trumpas-slaptažodis-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": ".\\e2e\\test-results\\f1-registracija-prisijungi-a2fa9-1-3-per-trumpas-slaptažodis-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f9b6227d994513b695af-a292b6897dc5cd95631a",
+              "file": "f1-registracija-prisijungimas.spec.js",
+              "line": 56,
+              "column": 3
+            },
+            {
+              "title": "F1-4: slaptažodis be specialaus simbolio",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 601,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-05T18:52:14.596Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": ".\\e2e\\test-results\\f1-registracija-prisijungi-6ab31-odis-be-specialaus-simbolio-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": ".\\e2e\\test-results\\f1-registracija-prisijungi-6ab31-odis-be-specialaus-simbolio-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f9b6227d994513b695af-e5b83b57199e9b592b4d",
+              "file": "f1-registracija-prisijungimas.spec.js",
+              "line": 71,
+              "column": 3
+            },
+            {
+              "title": "F1-5: nesutampantys slaptažodžiai",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 540,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-05T18:52:15.226Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": ".\\e2e\\test-results\\f1-registracija-prisijungi-ce69f-nesutampantys-slaptažodžiai-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": ".\\e2e\\test-results\\f1-registracija-prisijungi-ce69f-nesutampantys-slaptažodžiai-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f9b6227d994513b695af-b22647dae2b9327666d1",
+              "file": "f1-registracija-prisijungimas.spec.js",
+              "line": 86,
+              "column": 3
+            },
+            {
+              "title": "F1-6: jau egzistuojantis el. paštas (409)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 618,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-05T18:52:15.791Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": ".\\e2e\\test-results\\f1-registracija-prisijungi-54a78-zistuojantis-el-paštas-409--chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": ".\\e2e\\test-results\\f1-registracija-prisijungi-54a78-zistuojantis-el-paštas-409--chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f9b6227d994513b695af-0b0e545cacb76121172b",
+              "file": "f1-registracija-prisijungimas.spec.js",
+              "line": 102,
+              "column": 3
+            }
+          ]
+        },
+        {
+          "title": "F1: prisijungimas (/login)",
+          "file": "f1-registracija-prisijungimas.spec.js",
+          "line": 120,
+          "column": 6,
+          "specs": [
+            {
+              "title": "F1-7: neteisingas slaptažodis (401), el. paštas lieka įvestas",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 650,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-05T18:52:16.437Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": ".\\e2e\\test-results\\f1-registracija-prisijungi-f5ac7-401-el-paštas-lieka-įvestas-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": ".\\e2e\\test-results\\f1-registracija-prisijungi-f5ac7-401-el-paštas-lieka-įvestas-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f9b6227d994513b695af-10fe2baf932101be0657",
+              "file": "f1-registracija-prisijungimas.spec.js",
+              "line": 125,
+              "column": 3
+            },
+            {
+              "title": "F1-8: tušti prisijungimo laukai",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 618,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-05T18:52:17.121Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": ".\\e2e\\test-results\\f1-registracija-prisijungi-f4989-8-tušti-prisijungimo-laukai-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": ".\\e2e\\test-results\\f1-registracija-prisijungi-f4989-8-tušti-prisijungimo-laukai-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f9b6227d994513b695af-5fe7bef57ba1c1b924c1",
+              "file": "f1-registracija-prisijungimas.spec.js",
+              "line": 142,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "f2-dalyku-ivedimas.spec.js",
+      "file": "f2-dalyku-ivedimas.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "F2: pasirenkamų dalykų įvedimas",
+          "file": "f2-dalyku-ivedimas.spec.js",
+          "line": 45,
+          "column": 6,
+          "specs": [
+            {
+              "title": "E1: tuščias sąrašas",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 655,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-05T18:52:17.790Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": ".\\e2e\\test-results\\f2-dalyku-ivedimas-F2-pasi-0a4aa-įvedimas-E1-tuščias-sąrašas-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": ".\\e2e\\test-results\\f2-dalyku-ivedimas-F2-pasi-0a4aa-įvedimas-E1-tuščias-sąrašas-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "0cebd2a33a9d2e3f4742-b2f223fa495c3d266a4b",
+              "file": "f2-dalyku-ivedimas.spec.js",
+              "line": 46,
+              "column": 3
+            },
+            {
+              "title": "E2: pavadinimas ilgesnis nei 50 simbolių",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 690,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-05T18:52:18.574Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": ".\\e2e\\test-results\\f2-dalyku-ivedimas-F2-pasi-258eb-as-ilgesnis-nei-50-simbolių-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": ".\\e2e\\test-results\\f2-dalyku-ivedimas-F2-pasi-258eb-as-ilgesnis-nei-50-simbolių-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "0cebd2a33a9d2e3f4742-a9b671ffccce28bf0e92",
+              "file": "f2-dalyku-ivedimas.spec.js",
+              "line": 55,
+              "column": 3
+            },
+            {
+              "title": "E3: kreditai lygūs 0",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 614,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-05T18:52:19.310Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": ".\\e2e\\test-results\\f2-dalyku-ivedimas-F2-pasi-e91c4-vedimas-E3-kreditai-lygūs-0-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": ".\\e2e\\test-results\\f2-dalyku-ivedimas-F2-pasi-e91c4-vedimas-E3-kreditai-lygūs-0-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "0cebd2a33a9d2e3f4742-73edee15a13db76a0665",
+              "file": "f2-dalyku-ivedimas.spec.js",
+              "line": 71,
+              "column": 3
+            },
+            {
+              "title": "E4: neigiami kreditai",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 683,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-05T18:52:19.958Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": ".\\e2e\\test-results\\f2-dalyku-ivedimas-F2-pasi-3cd6f-edimas-E4-neigiami-kreditai-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": ".\\e2e\\test-results\\f2-dalyku-ivedimas-F2-pasi-3cd6f-edimas-E4-neigiami-kreditai-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "0cebd2a33a9d2e3f4742-5fd97610e7757a5f1ea5",
+              "file": "f2-dalyku-ivedimas.spec.js",
+              "line": 82,
+              "column": 3
+            },
+            {
+              "title": "E5: kreditai neįvesti",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 648,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-05T18:52:20.682Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": ".\\e2e\\test-results\\f2-dalyku-ivedimas-F2-pasi-7031f-edimas-E5-kreditai-neįvesti-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": ".\\e2e\\test-results\\f2-dalyku-ivedimas-F2-pasi-7031f-edimas-E5-kreditai-neįvesti-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "0cebd2a33a9d2e3f4742-68b2aec66e618563607b",
+              "file": "f2-dalyku-ivedimas.spec.js",
+              "line": 93,
+              "column": 3
+            },
+            {
+              "title": "E6: dublikatas („Matematika“ / „ matematika “)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 708,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-05T18:52:21.365Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": ".\\e2e\\test-results\\f2-dalyku-ivedimas-F2-pasi-99421-Matematika“-„-matematika-“--chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": ".\\e2e\\test-results\\f2-dalyku-ivedimas-F2-pasi-99421-Matematika“-„-matematika-“--chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "0cebd2a33a9d2e3f4742-789ab14d8f4e87943a78",
+              "file": "f2-dalyku-ivedimas.spec.js",
+              "line": 104,
+              "column": 3
+            },
+            {
+              "title": "E7: aprašymas ilgesnis nei 2000 simbolių",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 642,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-05T18:52:22.131Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": ".\\e2e\\test-results\\f2-dalyku-ivedimas-F2-pasi-abe9b--ilgesnis-nei-2000-simbolių-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": ".\\e2e\\test-results\\f2-dalyku-ivedimas-F2-pasi-abe9b--ilgesnis-nei-2000-simbolių-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "0cebd2a33a9d2e3f4742-305156d2ccc012dfa0af",
+              "file": "f2-dalyku-ivedimas.spec.js",
+              "line": 119,
+              "column": 3
+            },
+            {
+              "title": "E8: po klaidos visi įvesti duomenys išlieka",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 686,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-05T18:52:22.820Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": ".\\e2e\\test-results\\f2-dalyku-ivedimas-F2-pasi-ce513-isi-įvesti-duomenys-išlieka-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": ".\\e2e\\test-results\\f2-dalyku-ivedimas-F2-pasi-ce513-isi-įvesti-duomenys-išlieka-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "0cebd2a33a9d2e3f4742-9c75d8215d76ff09e577",
+              "file": "f2-dalyku-ivedimas.spec.js",
+              "line": 133,
+              "column": 3
+            },
+            {
+              "title": "E9: užpildyto įrašo trynimas šiukšliadėžės mygtuku",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 776,
+                      "error": {
+                        "message": "Error: Užpildytas įrašas ištrintas be patvirtinimo ir be galimybės atšaukti\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m",
+                        "stack": "Error: Užpildytas įrašas ištrintas be patvirtinimo ir be galimybės atšaukti\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n    at .\\e2e\\tests\\f2-dalyku-ivedimas.spec.js:176:7",
+                        "location": {
+                          "file": ".\\e2e\\tests\\f2-dalyku-ivedimas.spec.js",
+                          "column": 7,
+                          "line": 176
+                        },
+                        "snippet": " \u001b[90m 174 |\u001b[39m       dialogShown \u001b[33m||\u001b[39m confirmVisible \u001b[33m||\u001b[39m undoVisible\u001b[33m,\u001b[39m\n \u001b[90m 175 |\u001b[39m       \u001b[32m'Užpildytas įrašas ištrintas be patvirtinimo ir be galimybės atšaukti'\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 176 |\u001b[39m     )\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\n \u001b[90m     |\u001b[39m       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 177 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Pvz.: Dirbtinis intelektas'\u001b[39m)\u001b[33m.\u001b[39mfirst())\u001b[33m.\u001b[39mtoHaveValue(filled\u001b[33m.\u001b[39mname)\n \u001b[90m 178 |\u001b[39m   })\n \u001b[90m 179 |\u001b[39m })"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": ".\\e2e\\tests\\f2-dalyku-ivedimas.spec.js",
+                            "column": 7,
+                            "line": 176
+                          },
+                          "message": "Error: Užpildytas įrašas ištrintas be patvirtinimo ir be galimybės atšaukti\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  174 |       dialogShown || confirmVisible || undoVisible,\n  175 |       'Užpildytas įrašas ištrintas be patvirtinimo ir be galimybės atšaukti'\n> 176 |     ).toBe(true)\n      |       ^\n  177 |     await expect(page.getByPlaceholder('Pvz.: Dirbtinis intelektas').first()).toHaveValue(filled.name)\n  178 |   })\n  179 | })\n    at .\\e2e\\tests\\f2-dalyku-ivedimas.spec.js:176:7"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-05T18:52:23.545Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": ".\\e2e\\test-results\\f2-dalyku-ivedimas-F2-pasi-0689d-nimas-šiukšliadėžės-mygtuku-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": ".\\e2e\\test-results\\f2-dalyku-ivedimas-F2-pasi-0689d-nimas-šiukšliadėžės-mygtuku-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": ".\\e2e\\test-results\\f2-dalyku-ivedimas-F2-pasi-0689d-nimas-šiukšliadėžės-mygtuku-chromium\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": ".\\e2e\\test-results\\f2-dalyku-ivedimas-F2-pasi-0689d-nimas-šiukšliadėžės-mygtuku-chromium\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": ".\\e2e\\tests\\f2-dalyku-ivedimas.spec.js",
+                        "column": 7,
+                        "line": 176
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "0cebd2a33a9d2e3f4742-db7ccffb94811258e6c0",
+              "file": "f2-dalyku-ivedimas.spec.js",
+              "line": 154,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-05T18:52:06.515Z",
+    "duration": 18391.907,
+    "expected": 17,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}
