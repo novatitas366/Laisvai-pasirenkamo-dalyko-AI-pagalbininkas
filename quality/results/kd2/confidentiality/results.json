@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-05T15:07:36.074Z",
+  "results": [
+    {
+      "n": 10,
+      "endpoint": "GET /api/conversations/:id",
+      "attempts": 10,
+      "rejected": 0,
+      "leaked": 10,
+      "rate": 0
+    },
+    {
+      "n": 10,
+      "endpoint": "PATCH /api/conversations/:id/rename",
+      "attempts": 10,
+      "rejected": 0,
+      "leaked": 0,
+      "rate": 0
+    },
+    {
+      "n": 10,
+      "endpoint": "GET /api/documents/:id",
+      "attempts": 10,
+      "rejected": 10,
+      "leaked": 0,
+      "rate": 100
+    },
+    {
+      "n": 10,
+      "endpoint": "DELETE /api/documents/:id",
+      "attempts": 10,
+      "rejected": 10,
+      "leaked": 0,
+      "rate": 100
+    },
+    {
+      "n": 100,
+      "endpoint": "GET /api/conversations/:id",
+      "attempts": 100,
+      "rejected": 0,
+      "leaked": 100,
+      "rate": 0
+    },
+    {
+      "n": 100,
+      "endpoint": "PATCH /api/conversations/:id/rename",
+      "attempts": 100,
+      "rejected": 0,
+      "leaked": 0,
+      "rate": 0
+    },
+    {
+      "n": 100,
+      "endpoint": "GET /api/documents/:id",
+      "attempts": 100,
+      "rejected": 100,
+      "leaked": 0,
+      "rate": 100
+    },
+    {
+      "n": 100,
+      "endpoint": "DELETE /api/documents/:id",
+      "attempts": 100,
+      "rejected": 100,
+      "leaked": 0,
+      "rate": 100
+    }
+  ]
+}

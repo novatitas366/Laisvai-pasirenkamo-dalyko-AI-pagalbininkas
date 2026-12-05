@@ -1,0 +1,343 @@
+{
+  "date": "2026-12-05T15:55:16.633Z",
+  "runsPerCase": 10,
+  "limitMs": 200,
+  "results": [
+    {
+      "page": "/login",
+      "preset": "desktop",
+      "runs": [
+        {
+          "finalUrl": "http://localhost:4173/login",
+          "tbt": 0,
+          "fcp": 588.854,
+          "lcp": 588.854,
+          "score": 100
+        },
+        {
+          "finalUrl": "http://localhost:4173/login",
+          "tbt": 0,
+          "fcp": 597.818,
+          "lcp": 597.818,
+          "score": 100
+        },
+        {
+          "finalUrl": "http://localhost:4173/login",
+          "tbt": 0,
+          "fcp": 591.994,
+          "lcp": 591.994,
+          "score": 100
+        },
+        {
+          "finalUrl": "http://localhost:4173/login",
+          "tbt": 0,
+          "fcp": 601.503,
+          "lcp": 601.503,
+          "score": 100
+        },
+        {
+          "finalUrl": "http://localhost:4173/login",
+          "tbt": 0,
+          "fcp": 569.504,
+          "lcp": 569.504,
+          "score": 100
+        },
+        {
+          "finalUrl": "http://localhost:4173/login",
+          "tbt": 0,
+          "fcp": 537.985,
+          "lcp": 537.985,
+          "score": 100
+        },
+        {
+          "finalUrl": "http://localhost:4173/login",
+          "tbt": 0,
+          "fcp": 594.142,
+          "lcp": 594.142,
+          "score": 100
+        },
+        {
+          "finalUrl": "http://localhost:4173/login",
+          "tbt": 0,
+          "fcp": 567.925,
+          "lcp": 567.925,
+          "score": 100
+        },
+        {
+          "finalUrl": "http://localhost:4173/login",
+          "tbt": 0,
+          "fcp": 598.267,
+          "lcp": 598.267,
+          "score": 100
+        },
+        {
+          "finalUrl": "http://localhost:4173/login",
+          "tbt": 0,
+          "fcp": 544.647,
+          "lcp": 544.647,
+          "score": 100
+        }
+      ],
+      "retries": 0,
+      "tbt": {
+        "mean": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0,
+        "sd": 0
+      },
+      "lcpMean": 579.2639,
+      "scoreMean": 100
+    },
+    {
+      "page": "/login",
+      "preset": "mobile",
+      "runs": [
+        {
+          "finalUrl": "http://localhost:4173/login",
+          "tbt": 0,
+          "fcp": 2143.957,
+          "lcp": 2143.957,
+          "score": 97
+        },
+        {
+          "finalUrl": "http://localhost:4173/login",
+          "tbt": 0,
+          "fcp": 2144.694,
+          "lcp": 2144.694,
+          "score": 97
+        },
+        {
+          "finalUrl": "http://localhost:4173/login",
+          "tbt": 0,
+          "fcp": 2158.436,
+          "lcp": 2158.436,
+          "score": 97
+        },
+        {
+          "finalUrl": "http://localhost:4173/login",
+          "tbt": 0,
+          "fcp": 2164.608,
+          "lcp": 2164.608,
+          "score": 97
+        },
+        {
+          "finalUrl": "http://localhost:4173/login",
+          "tbt": 0,
+          "fcp": 2157.474,
+          "lcp": 2157.474,
+          "score": 97
+        },
+        {
+          "finalUrl": "http://localhost:4173/login",
+          "tbt": 0,
+          "fcp": 2144.561,
+          "lcp": 2144.561,
+          "score": 97
+        },
+        {
+          "finalUrl": "http://localhost:4173/login",
+          "tbt": 0,
+          "fcp": 2177.071,
+          "lcp": 2177.071,
+          "score": 96
+        },
+        {
+          "finalUrl": "http://localhost:4173/login",
+          "tbt": 0,
+          "fcp": 2208.142,
+          "lcp": 2208.142,
+          "score": 96
+        },
+        {
+          "finalUrl": "http://localhost:4173/login",
+          "tbt": 0,
+          "fcp": 2131.46,
+          "lcp": 2131.46,
+          "score": 97
+        },
+        {
+          "finalUrl": "http://localhost:4173/login",
+          "tbt": 0,
+          "fcp": 2140.473,
+          "lcp": 2140.473,
+          "score": 97
+        }
+      ],
+      "retries": 0,
+      "tbt": {
+        "mean": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0,
+        "sd": 0
+      },
+      "lcpMean": 2157.0876,
+      "scoreMean": 96.8
+    },
+    {
+      "page": "/rekomendacijos",
+      "preset": "desktop",
+      "runs": [
+        {
+          "finalUrl": "http://localhost:4173/rekomendacijos",
+          "tbt": 0,
+          "fcp": 747.597,
+          "score": null
+        },
+        {
+          "finalUrl": "http://localhost:4173/rekomendacijos",
+          "tbt": 0,
+          "fcp": 625.486,
+          "score": null
+        },
+        {
+          "finalUrl": "http://localhost:4173/rekomendacijos",
+          "tbt": 0,
+          "fcp": 557.295,
+          "lcp": 557.295,
+          "score": 100
+        },
+        {
+          "finalUrl": "http://localhost:4173/rekomendacijos",
+          "tbt": 0,
+          "fcp": 580.1,
+          "score": null
+        },
+        {
+          "finalUrl": "http://localhost:4173/rekomendacijos",
+          "tbt": 0,
+          "fcp": 543.962,
+          "score": null
+        },
+        {
+          "finalUrl": "http://localhost:4173/rekomendacijos",
+          "tbt": 0,
+          "fcp": 595.181,
+          "score": null
+        },
+        {
+          "finalUrl": "http://localhost:4173/rekomendacijos",
+          "tbt": 0,
+          "fcp": 527.935,
+          "lcp": 527.935,
+          "score": 100
+        },
+        {
+          "finalUrl": "http://localhost:4173/rekomendacijos",
+          "tbt": 0,
+          "fcp": 594.196,
+          "score": null
+        },
+        {
+          "finalUrl": "http://localhost:4173/rekomendacijos",
+          "tbt": 0,
+          "fcp": 602.199,
+          "score": null
+        },
+        {
+          "finalUrl": "http://localhost:4173/rekomendacijos",
+          "tbt": 0,
+          "fcp": 587.158,
+          "score": null
+        }
+      ],
+      "retries": 0,
+      "tbt": {
+        "mean": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0,
+        "sd": 0
+      },
+      "lcpMean": 542.615,
+      "scoreMean": 100
+    },
+    {
+      "page": "/rekomendacijos",
+      "preset": "mobile",
+      "runs": [
+        {
+          "finalUrl": "http://localhost:4173/rekomendacijos",
+          "tbt": 0,
+          "fcp": 2171.558,
+          "lcp": 2171.558,
+          "score": 97
+        },
+        {
+          "finalUrl": "http://localhost:4173/rekomendacijos",
+          "tbt": 0,
+          "fcp": 2196.006,
+          "lcp": 2196.006,
+          "score": 96
+        },
+        {
+          "finalUrl": "http://localhost:4173/rekomendacijos",
+          "tbt": 3.8399999999996908,
+          "fcp": 2167.215,
+          "lcp": 2167.215,
+          "score": 97
+        },
+        {
+          "finalUrl": "http://localhost:4173/rekomendacijos",
+          "tbt": 0,
+          "fcp": 2209.503,
+          "lcp": 2209.503,
+          "score": 96
+        },
+        {
+          "finalUrl": "http://localhost:4173/rekomendacijos",
+          "tbt": 0,
+          "fcp": 2214.043,
+          "lcp": 2214.043,
+          "score": 96
+        },
+        {
+          "finalUrl": "http://localhost:4173/rekomendacijos",
+          "tbt": 0,
+          "fcp": 2194.008,
+          "lcp": 2194.008,
+          "score": 96
+        },
+        {
+          "finalUrl": "http://localhost:4173/rekomendacijos",
+          "tbt": 0,
+          "fcp": 2167.069,
+          "lcp": 2167.069,
+          "score": 97
+        },
+        {
+          "finalUrl": "http://localhost:4173/rekomendacijos",
+          "tbt": 0,
+          "fcp": 2198.063,
+          "lcp": 2198.063,
+          "score": 96
+        },
+        {
+          "finalUrl": "http://localhost:4173/rekomendacijos",
+          "tbt": 0,
+          "fcp": 2237.488,
+          "lcp": 2237.488,
+          "score": 96
+        },
+        {
+          "finalUrl": "http://localhost:4173/rekomendacijos",
+          "tbt": 0,
+          "fcp": 2220.741,
+          "lcp": 2220.741,
+          "score": 96
+        }
+      ],
+      "retries": 0,
+      "tbt": {
+        "mean": 0.3839999999999691,
+        "median": 0,
+        "min": 0,
+        "max": 3.8399999999996908,
+        "sd": 1.1519999999999073
+      },
+      "lcpMean": 2197.5694000000003,
+      "scoreMean": 96.3
+    }
+  ]
+}
