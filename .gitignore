@@ -52,3 +52,4 @@ coverage/
 client/coverage/
 server/coverage/
 docs/
+quality/results/kd2/time-behaviour/bandomasis/

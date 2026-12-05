@@ -1,0 +1,15 @@
+{
+  "name": "elective-assistant-perf",
+  "version": "1.0.0",
+  "private": true,
+  "description": "KD2 Time Behaviour (ISO/IEC 25010) – Lighthouse TBT matavimas, 10 paleidimų",
+  "type": "module",
+  "scripts": {
+    "measure": "node scripts/run-lighthouse.mjs",
+    "measure:quick": "node scripts/run-lighthouse.mjs --runs 2"
+  },
+  "devDependencies": {
+    "lighthouse": "^12.0.0",
+    "puppeteer": "^24.0.0"
+  }
+}

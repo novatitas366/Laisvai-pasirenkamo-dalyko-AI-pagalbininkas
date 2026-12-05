@@ -18,6 +18,6 @@ module.exports = {
     },
   },
   testMatch: ['**/tests/**/*.test.js'],
-  testPathIgnorePatterns: ['/node_modules/', '/tests/integration/'],
+  testPathIgnorePatterns: ['/node_modules/', '/tests/integration/', '/tests/kd2/'],
   testTimeout: 10000,
 }
